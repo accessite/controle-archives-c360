@@ -1,6 +1,8 @@
 # Vérificateur d’archives fiscales Commerce 360
 
-**[Télécharger le vérificateur HTML v1.1.1](https://github.com/accessite/controle-archives-c360/releases/download/v1.1.1/commerce360-verificateur-fiscal-1.1.1.html)**
+**[Télécharger le vérificateur sur GitHub](https://github.com/accessite/controle-archives-c360/releases)**
+
+Dans la section **Assets** de la version souhaitée, télécharger le fichier `.html` et le fichier `SHA256SUMS`.
 
 Le fichier HTML fonctionne hors ligne dans un navigateur récent sur Windows, macOS ou Linux. La clé publique Commerce 360 est intégrée. La vérification s’effectue sur le poste, sans installation ni compte Commerce 360.
 
@@ -12,4 +14,4 @@ Le fichier HTML fonctionne hors ligne dans un navigateur récent sur Windows, ma
 
 ## Autres téléchargements
 
-La [release v1.1.1](https://github.com/accessite/controle-archives-c360/releases/tag/v1.1.1) propose aussi les applications graphiques et les exécutables en ligne de commande pour macOS Apple Silicon, Windows x64 et Linux x64. Le [fichier SHA256SUMS](https://github.com/accessite/controle-archives-c360/releases/download/v1.1.1/SHA256SUMS) permet de vérifier l’empreinte de chaque téléchargement.
+Les applications graphiques et les exécutables en ligne de commande pour macOS Apple Silicon, Windows x64 et Linux x64 se trouvent dans les fichiers de la même version. Le fichier `SHA256SUMS` permet de vérifier l’empreinte de chaque téléchargement.
